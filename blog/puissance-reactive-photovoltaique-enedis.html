@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puissance réactive photovoltaïque : courrier Enedis — GREENBIRDIE</title>
+  <meta name="description" content="Courrier Enedis, tan φ = -0,35, réglage des onduleurs, TURPE 7 : comprendre les obligations de puissance réactive des centrales photovoltaïques.">
+  <link rel="canonical" href="https://www.greenbirdie.com/blog/puissance-reactive-photovoltaique-enedis">
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.greenbirdie.com/blog/puissance-reactive-photovoltaique-enedis">
+  <meta property="og:title" content="Puissance réactive photovoltaïque : courrier Enedis — GREENBIRDIE">
+  <meta property="og:description" content="Courrier Enedis, tan φ = -0,35, réglage des onduleurs, TURPE 7 : comprendre les obligations de puissance réactive des centrales photovoltaïques.">
+  <meta property="og:image" content="https://www.greenbirdie.com/assets/images/article-puissance-reactive.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="GREENBIRDIE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Puissance réactive photovoltaïque : courrier Enedis — GREENBIRDIE">
+  <meta name="twitter:description" content="Courrier Enedis, tan φ = -0,35, réglage des onduleurs, TURPE 7 : comprendre les obligations de puissance réactive des centrales photovoltaïques.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Puissance réactive photovoltaïque : comprendre les courriers Enedis, les réglages des onduleurs et les risques pour les producteurs",
+    "description": "Courrier Enedis, tan φ = -0,35, réglage des onduleurs, TURPE 7 : comprendre les obligations de puissance réactive des centrales photovoltaïques.",
+    "url": "https://www.greenbirdie.com/blog/puissance-reactive-photovoltaique-enedis",
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-11-03",
+    "inLanguage": "fr-FR",
+    "image": "https://www.greenbirdie.com/assets/images/article-puissance-reactive.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "GREENBIRDIE",
+      "url": "https://www.greenbirdie.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GREENBIRDIE",
+      "url": "https://www.greenbirdie.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.greenbirdie.com/assets/images/logo-greenbirdie.png"
+      }
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.greenbirdie.com/"},{"@type":"ListItem","position":2,"name":"Ressources","item":"https://www.greenbirdie.com/blog/"},{"@type":"ListItem","position":3,"name":"Puissance réactive photovoltaïque : courrier Enedis","item":"https://www.greenbirdie.com/blog/puissance-reactive-photovoltaique-enedis"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Pourquoi ai-je reçu un courrier Enedis concernant ma centrale photovoltaïque ?","acceptedAnswer":{"@type":"Answer","text":"Enedis peut avoir identifié un écart apparent entre le comportement électrique de votre installation et la consigne de puissance réactive attendue. Ce courrier constitue une demande de vérification, pas nécessairement la preuve d'un mauvais réglage."}},
+    {"@type":"Question","name":"Quelle est la valeur de tan φ à appliquer sur mon onduleur photovoltaïque ?","acceptedAnswer":{"@type":"Answer","text":"Pour les nouveaux raccordements BT concernés depuis février 2023, Enedis prévoit une absorption correspondant à tan φ = -0,35 selon sa convention de signe. La valeur à saisir dans l'onduleur dépend également de la convention du fabricant. Il faut vérifier les documents de raccordement avant toute modification."}},
+    {"@type":"Question","name":"Toutes les centrales photovoltaïques doivent-elles être réglées à tan φ = -0,35 ?","acceptedAnswer":{"@type":"Answer","text":"Non. La consigne dépend notamment de la date, des caractéristiques et des conditions de raccordement. Les installations anciennes peuvent relever d'autres prescriptions."}},
+    {"@type":"Question","name":"L'énergie réactive est-elle encore facturée en basse tension ?","acceptedAnswer":{"@type":"Answer","text":"La composante de facturation de l'énergie réactive en BT a été supprimée avec l'entrée en vigueur du TURPE 7 au 1er août 2025. Les obligations techniques et contractuelles restent néanmoins applicables."}},
+    {"@type":"Question","name":"Peut-on être facturé pour l'énergie réactive en HTA ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Selon les conditions contractuelles et tarifaires applicables, des échanges d'énergie réactive peuvent donner lieu à une facturation spécifique."}},
+    {"@type":"Question","name":"Un courrier Enedis peut-il conduire à l'arrêt de la production ?","acceptedAnswer":{"@type":"Answer","text":"Un simple courrier d'alerte ne signifie pas que la centrale sera automatiquement déconnectée. En revanche, une non-conformité persistante peut entraîner des mesures prévues par les contrats applicables, pouvant aller jusqu'à une suspension de l'accès au réseau dans certaines circonstances."}},
+    {"@type":"Question","name":"Qui doit intervenir pour corriger le réglage ?","acceptedAnswer":{"@type":"Answer","text":"Selon l'origine du problème, l'intervention peut relever de l'installateur, du mainteneur, de l'intégrateur du système de régulation ou d'un bureau d'études spécialisé en électrotechnique. Il est recommandé de faire valider la consigne et son interprétation avant toute modification."}}
+  ]}
+  </script>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<header class="hero hero--page">
+  <div class="hero-inner">
+    <nav class="breadcrumb">
+      <a href="../index.html">Accueil</a>
+      <a href="index.html">Ressources</a>
+      <span>Photovoltaïque</span>
+    </nav>
+    <div class="hero-eyebrow">Expertise technique</div>
+    <h1>Puissance réactive photovoltaïque : <em>comprendre le courrier Enedis</em></h1>
+    <div class="article-meta" style="margin-top:24px;">
+      <span class="article-cat">Photovoltaïque</span>
+      <time datetime="2026-11-03">Mis à jour le 3 novembre 2026</time>
+      <span>11 min de lecture</span>
+    </div>
+  </div>
+</header>
+
+<!-- ARTICLE -->
+<section class="section">
+  <div class="article-featured-img">
+    <img src="../assets/images/article-puissance-reactive.jpg" alt="Technicien en équipement de protection électrique intervenant sur un coffret de raccordement au réseau" width="550" height="367">
+  </div>
+
+  <div class="article-header">
+    <p style="font-size:17px;line-height:1.8;color:var(--text);">Enedis a engagé des campagnes de communication auprès de producteurs photovoltaïques raccordés en basse tension afin de vérifier le respect des consignes de puissance réactive. Ces courriers soulèvent plusieurs questions : pourquoi ces contrôles, que signifie la consigne tan φ = -0,35, comment vérifier son installation et quels sont les risques financiers ou contractuels ?</p>
+  </div>
+
+  <div class="article-body">
+
+    <p>Si une simple correction du paramétrage des onduleurs peut parfois résoudre le problème, d'autres situations nécessitent une analyse plus approfondie du fonctionnement électrique de la centrale et des mesures au point de livraison.</p>
+    <p>Voici les principales règles à connaître et les vérifications à effectuer.</p>
+
+    <h2>1. Pourquoi Enedis adresse-t-il des courriers aux producteurs photovoltaïques ?</h2>
+    <p>Le développement rapide des installations photovoltaïques modifie le fonctionnement des réseaux électriques de distribution.</p>
+    <p>Historiquement conçus pour acheminer l'électricité depuis les postes sources vers les consommateurs, ces réseaux accueillent désormais un nombre croissant de producteurs décentralisés. Cette évolution peut notamment créer des contraintes de tension, particulièrement lors des périodes de forte production photovoltaïque et de faible consommation locale.</p>
+    <p>La gestion de la puissance réactive constitue l'un des leviers permettant de maîtriser ces contraintes. Depuis février 2023, Enedis prévoit des consignes de réglage spécifiques pour les nouvelles installations de production raccordées en basse tension concernées par cette évolution.</p>
+    <p>Or, des écarts ont été constatés entre le comportement électrique de certaines installations et les consignes attendues. Ces écarts peuvent notamment provenir :</p>
+    <ul class="checklist" style="margin:20px 0;">
+      <li>d'un réglage absent ou incorrect des onduleurs ;</li>
+      <li>d'une inversion du sens de la puissance réactive ;</li>
+      <li>d'une consigne mal transmise au système de régulation ;</li>
+      <li>d'un écart entre les grandeurs mesurées aux onduleurs et au point de livraison ;</li>
+      <li>d'une modification de l'installation ou de son paramétrage depuis la mise en service.</li>
+    </ul>
+    <p>Enedis a donc engagé des démarches d'information et de vérification auprès des producteurs concernés.</p>
+
+    <div class="article-callout">
+      <p><strong>Recevoir un courrier ne constitue pas, en soi, la preuve d'une non-conformité.</strong><br>Il représente néanmoins un signal à examiner et auquel il convient de répondre.</p>
+    </div>
+
+    <h2>2. Puissance active, puissance réactive et facteur de puissance : de quoi parle-t-on ?</h2>
+    <p>Une installation photovoltaïque produit de la puissance active, exprimée en kilowatts (kW), qui correspond à l'énergie électrique valorisable par autoconsommation ou injection sur le réseau. Mais les équipements électriques échangent également de la puissance réactive, exprimée en kilovoltampères réactifs (kvar).</p>
+    <p>La puissance réactive participe aux phénomènes électromagnétiques et à la régulation des tensions. Elle peut être fournie ou absorbée par certains équipements, notamment les onduleurs photovoltaïques.</p>
+    <p>Trois grandeurs sont à distinguer :</p>
+    <ul class="checklist" style="margin:20px 0;">
+      <li><strong>P</strong> : puissance active, exprimée en kW ;</li>
+      <li><strong>Q</strong> : puissance réactive, exprimée en kvar ;</li>
+      <li><strong>S</strong> : puissance apparente, exprimée en kVA.</li>
+    </ul>
+    <p>Elles sont liées par la relation :</p>
+    <p style="text-align:center;font-size:19px;font-weight:600;color:var(--dark);">S² = P² + Q²</p>
+    <p>Le facteur de puissance, souvent exprimé par cos φ, caractérise le rapport entre puissance active et puissance apparente. La tangente φ correspond, en valeur algébrique et selon les conventions retenues, au rapport :</p>
+    <p style="text-align:center;font-size:19px;font-weight:600;color:var(--dark);">tan φ = Q / P</p>
+    <p>C'est cette dernière grandeur qui intervient dans les consignes de réglage des installations photovoltaïques.</p>
+
+    <h3>Exemple : que signifie tan φ = -0,35 pour une centrale de 200 kW ?</h3>
+    <p>Prenons une installation photovoltaïque délivrant une puissance active de 200 kW. Pour une consigne tan φ = -0,35, selon la convention de signe concernée :</p>
+    <p style="text-align:center;font-size:19px;font-weight:600;color:var(--dark);">Q = 200 × (-0,35) = -70 kvar</p>
+    <p>L'installation doit donc présenter une puissance réactive correspondant à 70 kvar en absorption. La puissance apparente associée est alors d'environ :</p>
+    <p style="text-align:center;font-size:19px;font-weight:600;color:var(--dark);">S = √(200² + 70²) ≈ 212 kVA</p>
+    <p>Cet exemple illustre deux points importants. D'abord, la puissance réactive représente une grandeur significative à l'échelle de l'installation. Ensuite, la capacité apparente des onduleurs et les limites de fonctionnement doivent être prises en compte : un équipement ne peut pas nécessairement fournir simultanément sa puissance active maximale et n'importe quelle consigne de puissance réactive.</p>
+
+    <div class="article-callout">
+      <p><strong>Attention aux conventions de signe.</strong><br>Le signe de Q et celui de tan φ peuvent différer selon les conventions des fabricants, les interfaces de supervision et les documents techniques. L'objectif est de vérifier le sens physique de l'échange, pas simplement de recopier une valeur négative dans un menu.</p>
+    </div>
+
+    <h2>3. Que prévoit la réglementation sur la puissance réactive photovoltaïque ?</h2>
+
+    <h3>L'arrêté du 9 juin 2020</h3>
+    <p>L'arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement des installations raccordées aux réseaux électriques constitue une référence réglementaire importante. Son article 54 précise notamment les capacités minimales attendues pour certaines installations de production de type A.</p>
+    <p>En basse tension, pour les conditions de tension prévues par le texte, l'installation fonctionnant à sa puissance active maximale doit être capable :</p>
+    <ul class="checklist" style="margin:20px 0;">
+      <li>de fournir une puissance réactive d'au moins 0,4 × Pmax ;</li>
+      <li>ou d'absorber une puissance réactive d'au moins 0,35 × Pmax.</li>
+    </ul>
+    <p>Il s'agit de capacités techniques minimales, et non d'une consigne de fonctionnement identique pour toutes les installations. La capacité réglementaire et la consigne effectivement applicable sont deux notions distinctes. Le gestionnaire du réseau définit les conditions de fonctionnement dans le cadre de sa Documentation technique de référence et des documents contractuels de raccordement et d'exploitation.</p>
+
+    <h3>La consigne Enedis applicable depuis le 1er février 2023</h3>
+    <p>Pour les nouveaux raccordements basse tension concernés, Enedis a introduit une consigne d'absorption correspondant à tan φ = -0,35, selon sa convention de signe. Cette évolution concerne notamment les installations photovoltaïques raccordées en basse tension, dans le périmètre prévu par la Documentation technique de référence. Elle vise à améliorer l'accueil de la production renouvelable sur le réseau en contribuant à la maîtrise des élévations de tension.</p>
+    <p>Toutefois, une installation plus ancienne peut relever de dispositions différentes. Il convient donc de vérifier :</p>
+    <ol>
+      <li>la date d'entrée en file d'attente du raccordement ;</li>
+      <li>les caractéristiques de l'installation ;</li>
+      <li>la convention de raccordement et les éventuels avenants ;</li>
+      <li>les prescriptions techniques applicables au site ;</li>
+      <li>les réglages effectivement mis en œuvre.</li>
+    </ol>
+    <p>Il serait incorrect de considérer que toutes les centrales photovoltaïques existantes doivent systématiquement être reparamétrées à tan φ = -0,35.</p>
+
+    <h2>4. Pourquoi un onduleur correctement réglé ne garantit-il pas toujours la conformité ?</h2>
+    <p>C'est probablement le point le plus important du diagnostic. La puissance réactive peut être mesurée à plusieurs endroits d'une installation photovoltaïque. Or, le comportement électrique constaté au niveau des onduleurs n'est pas nécessairement identique à celui observé au point de livraison. Plusieurs phénomènes peuvent expliquer cette différence.</p>
+
+    <h3>Les consommations électriques internes</h3>
+    <p>Une centrale peut alimenter des équipements auxiliaires : transformateurs, systèmes de ventilation, automatismes ou autres consommateurs. Ces équipements peuvent modifier le bilan global de puissance réactive.</p>
+
+    <h3>Les câbles et les transformateurs</h3>
+    <p>Les liaisons électriques et les transformateurs peuvent eux-mêmes contribuer aux échanges de puissance réactive. Ces effets doivent notamment être examinés sur les installations disposant de longueurs de câbles importantes ou d'un raccordement en HTA.</p>
+
+    <h3>Le système de régulation</h3>
+    <p>Certaines centrales utilisent un automate ou un système de pilotage centralisé pour coordonner plusieurs onduleurs. Une consigne correcte au niveau du superviseur ne garantit pas nécessairement sa bonne application par tous les équipements.</p>
+
+    <h3>Les conventions de mesure et de signe</h3>
+    <p>Un autre problème fréquent concerne l'interprétation du sens de la puissance réactive. Selon les équipements, une valeur négative peut être associée à une convention différente de celle utilisée par Enedis. Un paramétrage apparemment correct peut donc conduire à l'effet inverse de celui recherché.</p>
+
+    <div class="article-callout">
+      <p><strong>Le diagnostic doit distinguer trois niveaux :</strong><br>la consigne contractuelle, le réglage des équipements et les mesures réellement constatées au point de livraison.</p>
+    </div>
+
+    <h2>5. Quels sont les risques en basse tension et en HTA ?</h2>
+    <p>Les conséquences d'un mauvais réglage ne sont pas identiques selon le niveau de raccordement de l'installation.</p>
+
+    <h3>Installation photovoltaïque raccordée en basse tension</h3>
+    <p>Depuis l'entrée en vigueur du TURPE 7, le 1er août 2025, la composante de facturation de l'énergie réactive a été supprimée pour les installations raccordées en basse tension. Cela ne signifie pas pour autant que les obligations techniques relatives à la puissance réactive ont disparu. Le producteur reste tenu de respecter les conditions applicables à son raccordement.</p>
+    <p>Une non-conformité persistante peut entraîner des demandes de correction et, selon les circonstances et les dispositions contractuelles, des mesures affectant l'accès au réseau. Le risque est donc principalement technique, opérationnel et contractuel.</p>
+
+    <h3>Installation photovoltaïque raccordée en HTA</h3>
+    <p>Pour une installation raccordée en haute tension A, les enjeux peuvent également être financiers. Les dispositions du TURPE prévoient des mécanismes de facturation de l'énergie réactive dans certaines conditions. Une installation dont le comportement sort des plages contractuelles applicables peut générer des coûts supplémentaires.</p>
+    <p>Selon la puissance de la centrale, son profil de fonctionnement, les quantités d'énergie réactive concernées et les règles tarifaires applicables, ces coûts peuvent représenter plusieurs milliers d'euros par an. Il faut donc examiner conjointement :</p>
+    <ul class="checklist" style="margin:20px 0;">
+      <li>les exigences contractuelles au point de livraison ;</li>
+      <li>les courbes de puissance active et réactive ;</li>
+      <li>les éventuels dépassements ;</li>
+      <li>les factures et les composantes tarifaires applicables ;</li>
+      <li>les possibilités de correction technique.</li>
+    </ul>
+    <p>En HTA, le bon réglage de la puissance réactive peut contribuer à éviter des surcoûts d'exploitation.</p>
+
+    <h2>6. Que faire si vous recevez un courrier Enedis sur la puissance réactive ?</h2>
+    <p>Une intervention sur les onduleurs ne doit pas être la première décision systématique. Une démarche structurée permet d'éviter des modifications inutiles, voire contre-productives.</p>
+
+    <div style="border:1px solid var(--border);border-radius:var(--radius);margin:28px 0;overflow:hidden;">
+      <div style="display:flex;gap:20px;padding:24px;border-bottom:1px solid var(--border);align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">1</div>
+        <div><strong>Analyser le courrier</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Identifier précisément ce que signale Enedis : une consigne potentiellement non respectée, un écart de niveau de puissance réactive, un écart de sens entre injection et absorption, ou une demande de justification ou de correction. Le courrier doit être rapproché des caractéristiques contractuelles du site.</p></div>
+      </div>
+      <div style="display:flex;gap:20px;padding:24px;border-bottom:1px solid var(--border);align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">2</div>
+        <div><strong>Vérifier la convention de raccordement</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Retrouver la consigne applicable et les documents associés. La date de raccordement, les prescriptions particulières et les éventuelles évolutions de la centrale sont déterminantes.</p></div>
+      </div>
+      <div style="display:flex;gap:20px;padding:24px;border-bottom:1px solid var(--border);align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">3</div>
+        <div><strong>Contrôler les paramétrages</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Examiner les paramètres des onduleurs et, le cas échéant, du système de régulation centralisée : mode de régulation, valeur de la consigne, conventions de signe et application effective de celle-ci.</p></div>
+      </div>
+      <div style="display:flex;gap:20px;padding:24px;border-bottom:1px solid var(--border);align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">4</div>
+        <div><strong>Analyser les mesures électriques</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Lorsque les données sont disponibles, l'analyse des puissances actives et réactives au point de livraison permet de comprendre le comportement réel du site. Les résultats doivent être interprétés en tenant compte des conditions de fonctionnement, du niveau de production et des limites techniques des équipements.</p></div>
+      </div>
+      <div style="display:flex;gap:20px;padding:24px;border-bottom:1px solid var(--border);align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">5</div>
+        <div><strong>Corriger et documenter</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Si un écart est confirmé, la solution peut consister en une correction de paramétrage, une intervention sur le système de régulation, une vérification des dispositifs de mesure ou une analyse électrique complémentaire. Après intervention, il est important de conserver les preuves des réglages et des contrôles réalisés.</p></div>
+      </div>
+      <div style="display:flex;gap:20px;padding:24px;align-items:flex-start;">
+        <div style="width:36px;height:36px;border-radius:50%;background:var(--dark-green);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">6</div>
+        <div><strong>Répondre à Enedis</strong><p style="color:var(--text-light);font-size:14px;margin:4px 0 0;">Une réponse documentée peut présenter la consigne applicable, les vérifications effectuées, les éventuelles corrections et les éléments attestant du comportement de l'installation. L'objectif n'est pas seulement de répondre au courrier, mais de démontrer que la situation technique a été correctement examinée.</p></div>
+      </div>
+    </div>
+
+    <h2>7. Comment GREENBIRDIE accompagne les producteurs photovoltaïques</h2>
+    <p>La gestion de la puissance réactive mobilise plusieurs compétences complémentaires : électrotechnique, exploitation photovoltaïque, régulation, comptage, réglementation et contrats d'accès au réseau. GREENBIRDIE accompagne les producteurs dans l'analyse des éventuelles non-conformités et l'identification des actions correctives. Selon les besoins de l'installation, notre accompagnement peut comprendre :</p>
+    <ul class="checklist" style="margin:20px 0;">
+      <li><strong>Analyse documentaire et contractuelle</strong> — vérification des conventions de raccordement, des prescriptions applicables et des échanges avec le gestionnaire de réseau.</li>
+      <li><strong>Diagnostic technique</strong> — analyse des paramètres des onduleurs, de la régulation et des données électriques disponibles.</li>
+      <li><strong>Identification des corrections</strong> — définition des réglages ou des investigations complémentaires nécessaires, en coordination avec les équipes d'exploitation et de maintenance.</li>
+      <li><strong>Assistance dans les échanges avec Enedis</strong> — préparation des éléments techniques permettant de justifier les vérifications et les corrections réalisées.</li>
+      <li><strong>Analyse des conséquences économiques</strong> — pour les installations concernées, examen des éventuelles facturations d'énergie réactive et recherche des possibilités d'optimisation.</li>
+    </ul>
+
+    <div class="article-callout">
+      <p><strong>Notre objectif :</strong> proposer une réponse proportionnée à chaque situation, depuis la simple vérification d'un paramétrage jusqu'à l'analyse électrique approfondie d'une installation.</p>
+    </div>
+
+    <h2>8. Questions fréquentes sur la puissance réactive photovoltaïque</h2>
+
+    <h3>Pourquoi ai-je reçu un courrier Enedis concernant ma centrale photovoltaïque ?</h3>
+    <p>Enedis peut avoir identifié un écart apparent entre le comportement électrique de votre installation et la consigne de puissance réactive attendue. Ce courrier constitue une demande de vérification, pas nécessairement la preuve d'un mauvais réglage.</p>
+
+    <h3>Quelle est la valeur de tan φ à appliquer sur mon onduleur photovoltaïque ?</h3>
+    <p>Pour les nouveaux raccordements BT concernés depuis février 2023, Enedis prévoit une absorption correspondant à tan φ = -0,35 selon sa convention de signe. La valeur à saisir dans l'onduleur dépend également de la convention du fabricant. Il faut vérifier les documents de raccordement avant toute modification.</p>
+
+    <h3>Toutes les centrales photovoltaïques doivent-elles être réglées à tan φ = -0,35 ?</h3>
+    <p>Non. La consigne dépend notamment de la date, des caractéristiques et des conditions de raccordement. Les installations anciennes peuvent relever d'autres prescriptions.</p>
+
+    <h3>L'énergie réactive est-elle encore facturée en basse tension ?</h3>
+    <p>La composante de facturation de l'énergie réactive en BT a été supprimée avec l'entrée en vigueur du TURPE 7 au 1er août 2025. Les obligations techniques et contractuelles restent néanmoins applicables.</p>
+
+    <h3>Peut-on être facturé pour l'énergie réactive en HTA ?</h3>
+    <p>Oui. Selon les conditions contractuelles et tarifaires applicables, des échanges d'énergie réactive peuvent donner lieu à une facturation spécifique.</p>
+
+    <h3>Un courrier Enedis peut-il conduire à l'arrêt de la production ?</h3>
+    <p>Un simple courrier d'alerte ne signifie pas que la centrale sera automatiquement déconnectée. En revanche, une non-conformité persistante peut entraîner des mesures prévues par les contrats applicables, pouvant aller jusqu'à une suspension de l'accès au réseau dans certaines circonstances.</p>
+
+    <h3>Qui doit intervenir pour corriger le réglage ?</h3>
+    <p>Selon l'origine du problème, l'intervention peut relever de l'installateur, du mainteneur, de l'intégrateur du système de régulation ou d'un bureau d'études spécialisé en électrotechnique. Il est recommandé de faire valider la consigne et son interprétation avant toute modification.</p>
+
+    <h2>Conclusion : la puissance réactive, un véritable sujet de conformité et d'exploitation</h2>
+    <p>Les courriers adressés par Enedis rappellent qu'une installation photovoltaïque ne doit pas seulement produire de l'énergie : elle doit également respecter les conditions techniques de son raccordement au réseau électrique. La puissance réactive constitue un paramètre essentiel de cette conformité.</p>
+    <p>Mais un écart signalé ne signifie pas nécessairement un mauvais réglage des onduleurs, et une modification de consigne sans diagnostic préalable peut être inadaptée. La bonne démarche consiste à rapprocher les exigences contractuelles, les paramètres des équipements et le comportement réellement mesuré au point de livraison.</p>
+
+    <div class="article-callout">
+      <p><strong>Vous avez reçu un courrier Enedis concernant la puissance réactive de votre installation photovoltaïque ?</strong><br>Les ingénieurs de GREENBIRDIE peuvent vous accompagner dans l'analyse de votre situation, la vérification des réglages et l'identification des actions correctives. <a href="../contact.html" style="color:var(--dark-green);font-weight:500;">Contactez GREENBIRDIE pour faire analyser votre installation.</a></p>
+    </div>
+
+    <h2>Références réglementaires et techniques</h2>
+    <ul>
+      <li><a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042036890" target="_blank" rel="noopener">Arrêté du 9 juin 2020, article 54 – Légifrance</a></li>
+      <li><a href="https://www.enedis.fr/presse/acceleration-enr-30-pour-cent-de-puissance-electrique-supplementaire-sans-travaux" target="_blank" rel="noopener">Enedis – Nouvelles consignes de réglage pour les installations solaires BT, 16 février 2023</a></li>
+      <li><a href="https://www.ffie.fr/actualites-et-evenements/actualites/detail/actualite/raccordement-bt" target="_blank" rel="noopener">FFIE – Évitez les écarts de réactif : vérifiez vos réglages sur vos installations BT</a></li>
+      <li><a href="https://www.cre.fr/fileadmin/Documents/Deliberations/2025/250204_2025-40_TURPE_7_HTA-BT.pdf" target="_blank" rel="noopener">CRE – Projet de décision TURPE 7 HTA-BT, 4 février 2025</a></li>
+      <li><a href="https://www.enedis.fr/sites/default/files/documents/pdf/brochure-tarifaire-turpe-7.pdf" target="_blank" rel="noopener">Enedis – Documentation tarifaire TURPE 7</a></li>
+    </ul>
+    <p style="font-size:14px;color:var(--muted);"><em>Cet article présente les principes généraux applicables. Les prescriptions techniques et contractuelles propres à chaque installation doivent être vérifiées avant toute intervention.</em></p>
+
+    <div class="article-tags">
+      <span class="tag">Puissance réactive</span>
+      <span class="tag">Enedis</span>
+      <span class="tag">Photovoltaïque</span>
+      <span class="tag">Onduleurs</span>
+      <span class="tag">TURPE 7</span>
+      <span class="tag">Raccordement</span>
+      <span class="tag">Conformité</span>
+    </div>
+
+    <div class="article-share">
+      Vous avez trouvé cet article utile ?
+      <strong>Partagez-le</strong> — ou <a href="../contact.html" style="color:var(--dark-green);font-weight:500;">contactez-nous</a> pour approfondir le sujet avec un expert GREENBIRDIE.
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Un courrier Enedis sur votre centrale photovoltaïque ?</h2>
+  <p>Les ingénieurs GREENBIRDIE analysent votre convention de raccordement, les paramètres de vos onduleurs et les mesures au point de livraison avant toute modification.</p>
+  <div class="cta-actions">
+    <a href="../contact.html" class="btn btn--white btn--lg">Faire analyser mon installation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    <a href="../production-energie.html" class="btn btn--outline-white">Production solaire</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <p style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:white;margin-bottom:8px;">GREENBIRDIE</p>
+      <p class="footer-tagline">L'énergie optimiste</p>
+    </div>
+    <div class="footer-col">
+      <h4>Nos expertises</h4>
+      <ul>
+        <li><a href="../achat-energie.html">Achat d'énergie</a></li>
+        <li><a href="../flexibilite-performance.html">Flexibilité &amp; performance</a></li>
+        <li><a href="../production-energie.html">Production solaire</a></li>
+        <li><a href="../notre-approche.html">Notre approche</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Secteurs</h4>
+      <ul>
+        <li><a href="../secteurs/grande-distribution.html">Grande distribution</a></li>
+        <li><a href="../secteurs/industrie.html">Industrie et ETI</a></li>
+        <li><a href="../secteurs/tertiaire.html">Tertiaire</a></li>
+        <li><a href="../secteurs/hotellerie.html">Hôtellerie</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="../contact.html">Parler à un expert</a></li>
+        <li><a href="mailto:contact@greenbirdie.com">contact@greenbirdie.com</a></li>
+        <li><a href="../a-propos.html">À propos</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 GREENBIRDIE EURL</p>
+    <div class="footer-legal">
+      <a href="../mentions-legales.html">Mentions légales</a>
+      <a href="../index.html">Accueil</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/nav.js?v=20261023"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
